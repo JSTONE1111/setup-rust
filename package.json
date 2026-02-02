@@ -28,7 +28,7 @@
   "devDependencies": {
     "@types/node": "^20.13.4",
     "@vercel/ncc": "^0.38.1",
-    "eslint": "^8.53.0",
+    "eslint": "^9.26.0",
     "eslint-config-moon": "^2.0.11",
     "prettier": "^3.2.5",
     "prettier-config-moon": "^1.1.2",
